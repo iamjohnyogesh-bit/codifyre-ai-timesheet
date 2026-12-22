@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codifyre-timesheet"
+version = "0.1.0"
+description = "Turn a clock-in/clock-out punch log into shifts, hours, overtime and project totals."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Yogesh Ramasubbu" }]
+keywords = ["timesheet", "overtime", "payroll", "hours", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: Office/Business",
+]
+dependencies = []
+
+[project.scripts]
+timesheet = "timesheet.cli:main"
+
+[tool.setuptools]
+packages = ["timesheet"]
